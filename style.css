@@ -201,10 +201,19 @@ footer{
         flex-direction:column ;
         gap: 15px;
         padding: 20px 0;
+        border-bottom: #ee0000;
+        border-color: #ee0000;
+        border-radius: 0px;
     }
 
     nav a{
-        font-size: 18px;
+    display: block;
+    padding: 20px 0;
+    text-decoration: none;
+    color: white;
+    font-size: 22px;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    border-radius: 0%;
     }
 
 }
