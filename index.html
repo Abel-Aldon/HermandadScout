@@ -72,6 +72,7 @@ h2{
     padding:20px;
     border-radius:10px;
     box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    position: relative;
 }
 
 .card2{
@@ -79,6 +80,7 @@ h2{
     padding:20px;
     border-radius:10px;
     box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    position: relative;
 }
 
 .card3{
@@ -86,6 +88,7 @@ h2{
     padding:20px;
     border-radius:10px;
     box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    position: relative;
 }
 
 .card4{
@@ -93,6 +96,7 @@ h2{
     padding:20px;
     border-radius:10px;
     box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    position: relative;
 }
 
 .card5{
@@ -100,6 +104,7 @@ h2{
     padding:20px;
     border-radius:10px;
     box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    position: relative;
 }
 
 .card1:hover {
@@ -131,6 +136,7 @@ h2{
     background-color: black;
     color: white;
 
+
 }
 
 nav a:hover {
@@ -138,6 +144,76 @@ nav a:hover {
     background-color: black;
 
 }
+
+.logo-lobato{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 60px;
+    opacity: 0.9;
+}
+
+.logo-tropa {
+
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 70px;
+    opacity: 0.9;
+
+}
+
+.logo-raider {
+
+    position: absolute;
+    top: 25px;
+    right: 10px;
+    width: 60px;
+    opacity: 0.9;
+
+}
+
+.logo-rover {
+
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 60px;
+    opacity: 0.9;
+
+}
+
+.logo-jefe{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 60px;
+}
+
+.logo-jefe img{
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: opacity 0.4s ease;
+}
+
+.jefe{
+    opacity: 1;
+}
+
+.jefe-hover{
+    opacity: 0;
+}
+
+.card5:hover .jefe{
+    opacity: 0;
+}
+
+.card5:hover .jefe-hover{
+    opacity: 1;
+}
+
 
 
 footer{
@@ -152,16 +228,25 @@ footer{
 <body>
 
 <header>
-    <h1>Hermandad Scout</h1>
+    <h1> Fundación Hermandad Scout</h1>
     <h2>¿Estás listo para la aventura?</h2>
 </header>
 
 <nav>
+    <a href="#quienes-somos">¿Quiénes Somos?</a>
     <a href="#que-son">¿Qué son?</a>
     <a href="#ramas">Ramas</a>
     <a href="#mision">Misión</a>
     <a href="#origen">Origen</a>
+
 </nav>
+
+<section id="quienes-somos">
+    <h2>¿Quiénes somos?</h2>
+    <p>Somos una fundación scout sin fines de lucro, el cual buscamos enseñar lo que es el escultismo y como aplicarlo a la vida diaria.</p>
+
+
+</section>
 
 <section id="que-son">
     <h2>¿Qué son los Scouts?</h2>
@@ -183,20 +268,24 @@ footer{
     <div class="card-container">
 
         <div class="card1">
+            <img src="img/lobo.png" class="logo-lobato">
             <h3>Lobatos</h3>
             <p>
                 Niños desde los 5 a 10 años aproximadamente. Aprenden valores básicos, trabajo en equipo y disciplina mediante juegos y actividades dinámicas.
             </p>
+
         </div>
 
         <div class="card2">
             <h3>Troperos</h3>
+            <img src="img/indio.png " class="logo-tropa">
             <p>
                 Jóvenes de 10 a 14 años que fortalecen su carácter, autonomía y habilidades en campismo y orientación.
             </p>
         </div>
 
         <div class="card3">
+            <img src="img/caballero.png" class="logo-raider">
             <h3>Raiders</h3>
             <p>
                 Adolescentes de 15 a 18 años, esta etapa es de mayor reto físico y mental. Se enfocan en liderazgo, retos técnicos y servicio comunitario.
@@ -204,6 +293,7 @@ footer{
         </div>
 
         <div class="card4">
+            <img src="/img/pirata.png" class="logo-rover">
             <h3>Rovers</h3>
             <p>
                 Jóvenes mayores de 18 años en adelante, que consolidan su proyecto de vida, lideran actividades y sirven como ejemplo para los más pequeños.
@@ -211,7 +301,11 @@ footer{
         </div>
 
         <div class="card5">
-            <h3>Jefes Scouts</h3>
+            <div class="logo-jefe">
+                <img src="/img/Baden.png" class="jefe">
+                <img src="img/Baden-inv.png" class="jefe-hover">
+            </div>
+            <h3>Jefes</h3>
             <p>
                 Son los adultos responsables de guiar,formar y acompañar a los jóvenes en su proceso.No imponen, orientan.
             </p>
